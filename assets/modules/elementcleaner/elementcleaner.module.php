@@ -1,6 +1,6 @@
 <?php
 /**
- * ElementCleaner 1.0.0 for Evolution CMS 1.4.x, 3.1 and 3.5 (PHP 5.6 - 8.4)
+ * ElementCleaner 1.0.0 for Evolution CMS 1.4.x, 3.1 and 3.5 (PHP 7.4 or later)
  *
  * Included by the module code (install/assets/modules/ElementCleaner.tpl)
  * inside evalModule(): the module properties are local variables.

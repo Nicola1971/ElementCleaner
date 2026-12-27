@@ -12,7 +12,8 @@
  * @internal    @installset base
  * @internal    @modx_category Admin
  * @internal    @properties &backup_dir=Backup folder (relative to site root or absolute path);string;_elementcleaner_backups/
- * @documentation Requirements: Evolution CMS 1.4 or later (3.1 and 3.5 supported), PHP 5.6 or later
+ * @documentation Requirements: Evolution CMS 1.4 or later (3.1 and 3.5 supported), PHP 7.4 or later. https://www.tattoocms.it/extras/modules/elementcleaner.html
+ * @reportissues https://github.com/Nicola1971/ElementCleaner/issues
  * @lastupdate  27/12/2026
  */
 return require MODX_BASE_PATH . 'assets/modules/elementcleaner/elementcleaner.module.php';

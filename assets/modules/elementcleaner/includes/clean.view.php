@@ -110,8 +110,9 @@ $ecEmpty = $ecCleaner->canCategories() ? $ecCleaner->emptyCategories() : array()
                     $desc = trim(strip_tags($el['description']));
                     $htmlId = 'ec-' . $type . '-' . $el['id']; ?>
                     <li class="ec-el" data-type="<?= $type ?>" data-name="<?= ec_h($el['name']) ?>" data-desc="<?= ec_h($desc) ?>" data-off="<?= $el['disabled'] === null ? '' : ($el['disabled'] ? 1 : 0) ?>" data-date="<?= $el['date'] ? date('Y-m-d', $el['date']) : '' ?>" data-usage="<?= $state ?>">
-                        <?php if ($el['blocked'] === '') { ?><input type="checkbox" class="ec-check" id="<?= $htmlId ?>" value="<?= $el['id'] ?>" /><?php } else { ?><i class="fa fa-lock ec-lock"></i><?php } ?>
-                        <label for="<?= $htmlId ?>"><?= ec_h($el['name']) ?></label> <span class="ec-info">(<?= $el['id'] ?>)</span>
+                        <?php if ($el['blocked'] === '') { ?><input type="checkbox" class="ec-check" id="<?= $htmlId ?>" value="<?= $el['id'] ?>" />
+                        <label for="<?= $htmlId ?>"><?= ec_h($el['name']) ?></label><?php } else { ?><i class="fa fa-lock ec-lock"></i>
+                        <span><?= ec_h($el['name']) ?></span><?php } ?> <span class="ec-info">(<?= $el['id'] ?>)</span>
                         <a href="index.php?a=<?= ElementCleaner::$types[$type]['edit'] ?>&amp;id=<?= $el['id'] ?>" target="main" title="<?= ec_h($ecLang['open']) ?>" aria-label="<?= ec_h($ecLang['open'] . ': ' . $el['name']) ?>"><i class="fa fa-pencil"></i></a>
                         <?php if ($el['disabled']) { ?><span class="ec-badge"><?= ec_h($ecLang['is_disabled']) ?></span><?php } ?>
                         <?php if ($el['blocked'] !== '') { ?><span class="ec-badge ec-ok"><?= ec_h(ec_ph($ecLang[$el['blocked']], array('n' => $el['docs']))) ?></span><?php } ?>
