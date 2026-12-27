@@ -17,6 +17,10 @@ ElementCleaner deletes the elements from the manager, not their files in `assets
 
 Install the zip with **Extras**.
 
+## 1.0.2
+
+- Tabs, corners and title identical to AdvancedUserManager
+
 ## 1.0.1
 
 - Same spacing and font sizes as MakeExtras

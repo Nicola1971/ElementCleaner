@@ -1,6 +1,6 @@
 <?php
 /**
- * ElementCleaner 1.0.1 for Evolution CMS 1.4.x, 3.1 and 3.5 (PHP 7.4 or later)
+ * ElementCleaner 1.0.2 for Evolution CMS 1.4.x, 3.1 and 3.5 (PHP 7.4 or later)
  *
  * Included by the module code (install/assets/modules/ElementCleaner.tpl)
  * inside evalModule(): the module properties are local variables.
@@ -21,7 +21,7 @@ require_once $ecPath . 'classes/ElementCleaner.php';
 require_once $ecPath . 'classes/ElementCleanerUsage.php';
 require_once $ecPath . 'classes/ElementCleanerBackups.php';
 
-$ecVersion = '1.0.1';
+$ecVersion = '1.0.2';
 $ecModuleId = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 $ecLang = ec_load_lang($ecPath . 'lang/', ec_cfg($modx, 'manager_language', 'english'));
 $ecTab = isset($_GET['ec_tab']) && in_array($_GET['ec_tab'], array('clean', 'backups', 'help'), true) ? $_GET['ec_tab'] : 'clean';
