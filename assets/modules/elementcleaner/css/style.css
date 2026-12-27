@@ -1,0 +1,143 @@
+/* ElementCleaner 1.0.0 - look of AdvancedUserManager, categories of MakeExtras */
+body {
+    --ec-card: #fff; --ec-text: #2f3640; --ec-line: #e3e7ec; --ec-field: #fff; --ec-field-line: #ced4da;
+    --ec-soft: #f3f6f9; --ec-accent: #0b6fc2; --ec-accent-soft: #e5f1fb; --ec-muted: #667080;
+    --ec-warn: #fdf4e0; --ec-warn-line: #ecd197; --ec-warn-text: #6e4b00;
+}
+body.darkness {
+    --ec-card: #282c33; --ec-text: #d5d9df; --ec-line: #3a4049; --ec-field: #1f2228; --ec-field-line: #454c57;
+    --ec-soft: #30353d; --ec-accent: #6db5f2; --ec-accent-soft: #25394c; --ec-muted: #a3a9b3;
+    --ec-warn: #3a301a; --ec-warn-line: #6d5826; --ec-warn-text: #f0d79c;
+}
+.ec {padding: 4px 1.25rem 2rem; color: var(--ec-text); font-size: 14px; background: transparent !important; border: 0 !important; box-shadow: none !important;}
+.ec [hidden] {display: none !important;}
+.ec a:not(.btn) {color: var(--ec-accent);}
+.ec label {margin: 0; cursor: pointer;}
+.ec small {display: block; font-size: 12px; line-height: 1.35; color: var(--ec-muted);}
+.ec-info {font-size: 12px; color: var(--ec-muted);}
+.ec-right {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-left: auto;}
+.ec-card {padding: 22px 24px; margin-bottom: 18px; border: 1px solid var(--ec-line); border-radius: 6px; background: var(--ec-card);}
+.ec-card h2 {margin: 0 0 14px; padding: 0; border: 0; font-size: 20px; font-weight: 600; color: inherit;}
+.ec-msg {padding: 14px 20px; margin: 0 1.25rem 14px; border-radius: 6px; color: #fff; background: #c2352b; font-size: 14px;}
+.ec-msg-success {background: #2b7a3d;}
+.ec-msg-warning {background: #9a5b00;}
+.ec-msg a {color: #fff; text-decoration: underline;}
+.ec-msg .ec-close {float: right; margin: -4px -8px 0 12px; padding: 0 8px !important; border: 0 !important; background: none !important; box-shadow: none !important; color: #fff !important; font-size: 22px; line-height: 28px; cursor: pointer;}
+
+/* types: same colors as MakeExtras */
+.ec-t-snippets {--t: #0e80cb;}
+.ec-t-chunks {--t: #7a5cc4;}
+.ec-t-plugins {--t: #2e9e5b;}
+.ec-t-modules {--t: #e8833a;}
+.ec-t-templates {--t: #1aa3b5;}
+.ec-t-tvs {--t: #d4477f;}
+.ec-t-categories {--t: var(--ec-muted);}
+.ec .fa[class*="ec-t-"] {margin-right: 3px; color: var(--t);}
+
+/* tabs: attached to the first card, like the ones of the manager */
+.ec-tabs {position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 0 4px; margin: 6px 0 -1px;}
+.ec .ec-tabs a {padding: 11px 18px; border: 1px solid transparent; border-radius: 6px 6px 0 0; font-size: 14px; text-decoration: none; color: var(--ec-text); opacity: .8;}
+.ec .ec-tabs a:hover {opacity: 1; background: var(--ec-soft);}
+.ec .ec-tabs a.ec-tab-on {font-weight: 600; opacity: 1; border-color: var(--ec-line); border-bottom-color: var(--ec-card); background: var(--ec-card);}
+.ec-tabs + .ec-card, .ec-tabs + form > .ec-card:first-of-type {border-top-left-radius: 0;}
+.ec-tabs .fa {margin-right: 6px;}
+
+/* fields and buttons */
+.ec .form-control {width: 100%; height: 44px; padding: 8px 14px; font-size: 14px; border: 1px solid var(--ec-field-line); border-radius: 6px; color: var(--ec-text); background-color: var(--ec-field); box-shadow: none;}
+.ec select.form-control {height: 44px !important; padding-right: 2.2em !important; line-height: 26px;}
+.ec .form-control:focus {border-color: #3b97e0; box-shadow: 0 0 0 3px rgba(59, 151, 224, .25); outline: 0;}
+.ec .form-control::placeholder {color: var(--ec-text); opacity: .5;}
+.ec .btn {display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 8px 18px; font-size: 14px; line-height: 1.3; border-radius: 6px;}
+.ec .btn-sm {min-height: 34px; padding: 5px 12px; font-size: 13px;}
+/* !important: the dark theme of the manager repaints focused and disabled buttons */
+.ec .btn-secondary {color: var(--ec-text) !important; background: var(--ec-field) !important; border: 1px solid var(--ec-field-line) !important;}
+.ec .btn-secondary:hover {background: var(--ec-soft) !important;}
+.ec .btn-primary {color: #fff !important; background: #0b6fc2 !important; border-color: #0b6fc2 !important;}
+.ec .btn-danger {color: #fff !important; background: #c2352b !important; border-color: #c2352b !important;}
+.ec .btn-danger .fa, .ec .btn-primary .fa {color: inherit;}
+.ec .btn-danger {gap: 5px;}
+.ec .btn-primary:hover, .ec .btn-danger:hover {filter: brightness(1.12);}
+.ec .btn:disabled, .ec .btn.disabled {opacity: .45; pointer-events: none;}
+.ec .btn:focus-visible, .ec a:focus-visible, .ec .ec-arrow:focus-visible {outline: 3px solid rgba(59, 151, 224, .6); outline-offset: 2px;}
+.ec input[type=checkbox] {flex: none; width: 18px; height: 18px; margin: 0; vertical-align: -4px; cursor: pointer;}
+.darkness .ec input[type=date] {color-scheme: dark;}
+
+/* the manager gives the dates a fixed width */
+.ec input[type=date].form-control {width: 100% !important; max-width: none;}
+
+/* filters */
+.ec-filters {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 22px;}
+.ec-wide {grid-column: span 2;}
+.ec-field > label:first-child, .ec-label {display: block; margin: 0 0 6px; font-weight: 600;}
+.ec-field > .btn {width: 100%;}
+.ec-pair {display: flex; gap: 8px;}
+.ec-pair select {flex: 0 0 38%; width: 38%;}
+.ec-pair input {flex: 1 1 0; min-width: 0;}
+.ec .ec-check-label {display: block; margin: 8px 0 0;}
+.ec-note {margin: 16px 0 0; font-size: 13px; color: var(--ec-muted);}
+
+/* types and bar over the list */
+.ec-types {display: flex; flex-wrap: wrap; align-items: center; gap: 8px;}
+.ec .ec-dot {padding: 7px 10px; border: 1px solid var(--ec-line); border-left: 3px solid var(--t); border-radius: 6px;}
+.ec-dot:hover {background: var(--ec-soft);}
+.ec-dot input {margin-right: 3px !important;}
+.ec-types a {text-decoration: none;}
+.ec-count {display: inline-block; min-width: 20px; padding: 0 7px; border-radius: 10px; background: var(--ec-accent-soft); font-size: 11px; font-weight: 400; line-height: 19px; text-align: center; white-space: nowrap;}
+.ec-bar {position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 16px 0 14px; padding: 12px 0; border-top: 1px solid var(--ec-line); border-bottom: 1px solid var(--ec-line); background: var(--ec-card);}
+.ec-bar b {font-size: 16px;}
+
+/* categories: the accordion of MakeExtras */
+.ec-cat {margin-bottom: 6px; border: 1px solid var(--ec-line); border-left: 3px solid var(--ec-line); border-radius: 4px;}
+.ec-cat.ec-has-sel {border-left-color: var(--ec-accent);}
+.ec-cat-head {display: flex; align-items: center; gap: 6px; padding: 9px 12px; cursor: pointer; user-select: none;}
+.ec-cat-head:hover {background: var(--ec-accent-soft);}
+.ec-cat-name {flex: 1 1 auto;}
+.ec .ec-arrow {margin: 0; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; color: var(--ec-muted) !important; font-size: 14px; line-height: 1; cursor: pointer;}
+.ec-has-sel .ec-cat-n {background: #0b6fc2; color: #fff;}
+.ec-closed .ec-cat-body {display: none;}
+.ec-cat-body {display: flex; flex-wrap: wrap; gap: 0 30px; padding: 12px 12px 4px 36px; border-top: 1px solid var(--ec-line);}
+.ec-type {flex: 1 1 260px; min-width: 220px; margin-bottom: 12px;}
+.ec-type-title {margin-bottom: 4px; font-weight: 600;}
+.ec-type ul {margin: 0; padding: 0; list-style: none;}
+.ec-el {position: relative; padding: 4px 0 4px 26px; overflow-wrap: anywhere;}
+.ec-el > .ec-check, .ec-el > .ec-lock {position: absolute; left: 0; top: 5px;}
+.ec-lock {width: 18px; line-height: 18px; text-align: center; color: var(--ec-muted);}
+.ec-el > a {margin-left: 2px; text-decoration: none; opacity: .75;}
+.ec-el > a:hover {opacity: 1;}
+.ec-badge {display: inline-block; padding: 1px 8px; border-radius: 10px; background: var(--ec-warn); color: var(--ec-warn-text); font-size: 11px; white-space: nowrap;}
+.ec-badge.ec-ok {background: var(--ec-accent-soft); color: var(--ec-accent);}
+.ec-emptycats {margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--ec-line);}
+.ec-emptylist {display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 10px;}
+.ec-empty-text {margin: 0; padding: 26px 0; text-align: center; color: var(--ec-muted);}
+
+/* summary before deleting, backups */
+.ec-warnbox {margin: 0 0 14px; padding: 12px 16px; border: 1px solid var(--ec-warn-line); border-radius: 6px; background: var(--ec-warn); color: var(--ec-warn-text);}
+.ec-links {display: block; margin-top: 6px;}
+.ec .ec-links a {margin-right: 18px; color: inherit; text-decoration: underline;}
+.ec-buttons {display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;}
+.ec-group + .ec-group {margin-top: 24px;}
+.ec-group h3 {margin: 0 0 10px; padding-left: 13px; font-size: 16px; font-weight: 600; color: inherit;}
+.ec-group h3 .ec-group-check {margin-right: 8px;}
+.ec .table-responsive {border: 1px solid var(--ec-line); border-radius: 6px; overflow-x: auto;}
+.ec table.ec-table {width: 100%; margin: 0; border: 0; border-collapse: collapse; color: var(--ec-text); background: transparent;}
+.ec .ec-table td {padding: 10px 12px; font-size: 14px; vertical-align: top; border: 0; border-top: 1px solid var(--ec-line); background: transparent; overflow-wrap: anywhere;}
+.ec .ec-table tr:first-child td {border-top: 0;}
+.ec-c {width: 1%;}
+.ec-group .ec-name {width: 34%;}
+.ec-group .ec-name + td {width: 20%;}
+.ec .ec-table tr.ec-warned {background: var(--ec-warn);}
+.ec-by {color: var(--ec-warn-text);}
+.ec-ref:not([hidden]) ~ .ec-ref::before {content: "\00b7\00a0";}
+.ec-kept:not(.ec-warned) label {opacity: .6;}
+.ec-actions form {display: inline-block; margin: 0 0 3px 4px;}
+.ec-actions {text-align: right;}
+.ec-help {margin: 0; padding-left: 20px;}
+.ec-help li {margin-bottom: 10px; max-width: 900px;}
+@media (max-width: 1000px) {.ec-filters {grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 600px) {
+    .ec {padding: 4px 10px 1.5rem;}
+    .ec-card {padding: 16px 14px;}
+    .ec-filters {grid-template-columns: minmax(0, 1fr);}
+    .ec-wide {grid-column: auto;}
+    .ec-cat-body {padding-left: 12px;}
+}

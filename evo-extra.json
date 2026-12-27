@@ -1,0 +1,8 @@
+{
+  "name": "ElementCleaner",
+  "type": "module",
+  "name_in_evo": "ElementCleaner",
+  "category": "Admin",
+  "description": "Bulk removal of old templates, TVs, chunks, snippets, plugins, modules and categories, with filters, usage check, backup and restore",
+  "author": "Nicola1971"
+}
