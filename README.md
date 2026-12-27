@@ -17,5 +17,9 @@ ElementCleaner deletes the elements from the manager, not their files in `assets
 
 Install the zip with **Extras**.
 
+## 1.0.1
+
+- Same spacing and font sizes as MakeExtras
+
 ## 1.0.0
 - First release.

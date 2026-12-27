@@ -4,7 +4,7 @@
  * Bulk removal of old templates, TVs, chunks, snippets, plugins, modules and whole categories, with filters, usage check, backup and restore
  *
  * @category    module
- * @version     1.0.0
+ * @version     1.0.1
  * @author      Nicola Lambathakis
  * @license     http://www.gnu.org/copyleft/gpl.html GNU Public License (GPL)
  * @icon        fa fa-eraser
